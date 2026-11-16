@@ -3566,5 +3566,85 @@
     "Budget": "Living",
     "Date": "2026-11-10T08:11:32.843",
     "IsAllocation": false
+  },
+  {
+    "Id": "d46d2e25-35cf-44f6-84ad-0d9649323573",
+    "Amount": 430,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-11-12T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "a492e2b6-9fe6-4e48-945e-c38450d7df8b",
+    "Amount": 2690,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Fun",
+    "Date": "2026-11-12T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "75a31321-6174-44e3-a2f3-20ccd1c7b76c",
+    "Amount": 350,
+    "Note": "bosch csoki",
+    "Budget": "Fun",
+    "Date": "2026-11-12T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "bb052650-5cbe-49d2-8cb6-e1a4c500433a",
+    "Amount": 2340,
+    "Note": "h\u00E9tker",
+    "Budget": "Fun",
+    "Date": "2026-11-13T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "49bc7d4b-48a2-406b-99df-6936da18068b",
+    "Amount": 4530,
+    "Note": "h\u00E9tker",
+    "Budget": "Fun",
+    "Date": "2026-11-13T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "ba5cf653-4301-42e5-b472-210987eb4a5a",
+    "Amount": 3930,
+    "Note": "h\u00E9tker",
+    "Budget": "Fun",
+    "Date": "2026-11-13T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "37abd7da-d1ba-498a-ba44-4435981079e2",
+    "Amount": 4150,
+    "Note": "dohi",
+    "Budget": "Fun",
+    "Date": "2026-11-13T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "742af2fa-be33-4394-812f-ee5433d62702",
+    "Amount": 4591,
+    "Note": "h\u00E9tker",
+    "Budget": "Fun",
+    "Date": "2026-11-13T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "68b87ff4-1964-4abf-853f-5da222816499",
+    "Amount": 4050,
+    "Note": "taxi",
+    "Budget": "Fun",
+    "Date": "2026-11-13T08:20:54.046",
+    "IsAllocation": false
+  },
+  {
+    "Id": "d839469e-e0a7-4d29-818f-86a0811fc628",
+    "Amount": 4190,
+    "Note": "leak",
+    "Budget": "Fun",
+    "Date": "2026-11-13T08:20:54.046",
+    "IsAllocation": false
   }
 ]
