@@ -3646,5 +3646,53 @@
     "Budget": "Fun",
     "Date": "2026-11-13T08:20:54.046",
     "IsAllocation": false
+  },
+  {
+    "Id": "d6c14c9c-52df-4307-afd3-42f5e46f2b3b",
+    "Amount": 1000,
+    "Note": "xtb",
+    "Budget": "Fun",
+    "Date": "2026-11-16T08:42:59.016",
+    "IsAllocation": false
+  },
+  {
+    "Id": "1782dc39-26df-4b06-a051-f21f8c128d2c",
+    "Amount": 6990,
+    "Note": "yt prem",
+    "Budget": "Fun",
+    "Date": "2026-11-16T08:42:59.016",
+    "IsAllocation": false
+  },
+  {
+    "Id": "bfb04391-83d8-4af6-a3c5-82d3213f53ae",
+    "Amount": 660,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-11-17T08:42:59.016",
+    "IsAllocation": false
+  },
+  {
+    "Id": "7b0dbb4d-cf9a-4826-a758-43a7522681a7",
+    "Amount": 1468,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-11-17T08:42:59.016",
+    "IsAllocation": false
+  },
+  {
+    "Id": "e45385b9-5d17-4011-b09d-7d82d4c7ac00",
+    "Amount": 5779,
+    "Note": "telo",
+    "Budget": "Fun",
+    "Date": "2026-11-17T08:42:59.016",
+    "IsAllocation": false
+  },
+  {
+    "Id": "f47ce787-0033-4bd3-9b99-b56e49c66ad2",
+    "Amount": 1976,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-11-18T08:42:59.016",
+    "IsAllocation": false
   }
 ]
