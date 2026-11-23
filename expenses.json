@@ -3694,5 +3694,53 @@
     "Budget": "Living",
     "Date": "2026-11-18T08:42:59.016",
     "IsAllocation": false
+  },
+  {
+    "Id": "eafb1118-a77a-49c2-9ae2-74a02701453f",
+    "Amount": 3490,
+    "Note": "rtl plusz",
+    "Budget": "Fun",
+    "Date": "2026-11-19T10:28:12.218",
+    "IsAllocation": false
+  },
+  {
+    "Id": "7b8b556c-eaac-497a-9f06-8ffc9ceea715",
+    "Amount": 930,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-11-20T10:28:12.218",
+    "IsAllocation": false
+  },
+  {
+    "Id": "6cf7c3d0-9399-4040-84d1-c9e7b8eb25cc",
+    "Amount": 620,
+    "Note": "p\u00E9ks\u00E9g",
+    "Budget": "Living",
+    "Date": "2026-11-20T10:28:12.218",
+    "IsAllocation": false
+  },
+  {
+    "Id": "4f54ad2b-4b7d-4f73-9b18-d2a196427d98",
+    "Amount": 3860,
+    "Note": "anya kar\u00E1csony",
+    "Budget": "Fun",
+    "Date": "2026-11-21T10:28:12.218",
+    "IsAllocation": false
+  },
+  {
+    "Id": "af4cfecf-9dee-4b3d-a9b8-511852baf0c6",
+    "Amount": 3600,
+    "Note": "pepco anya aj\u00E1nd\u00E9k",
+    "Budget": "Fun",
+    "Date": "2026-11-21T10:28:12.218",
+    "IsAllocation": false
+  },
+  {
+    "Id": "80b20b2f-5dba-4bd0-94db-745af2a24a27",
+    "Amount": 16297,
+    "Note": "k\u00EDnai \u00E9tterem",
+    "Budget": "Fun",
+    "Date": "2026-11-22T10:28:12.218",
+    "IsAllocation": false
   }
 ]
