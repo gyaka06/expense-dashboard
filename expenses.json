@@ -3742,5 +3742,69 @@
     "Budget": "Fun",
     "Date": "2026-11-22T10:28:12.218",
     "IsAllocation": false
+  },
+  {
+    "Id": "7edafc21-f7eb-417f-bd8e-891c2f8a9f82",
+    "Amount": 399,
+    "Note": "apple cloud",
+    "Budget": "Fun",
+    "Date": "2026-11-26T14:07:38.4007852+01:00",
+    "IsAllocation": false
+  },
+  {
+    "Id": "ebc7a9f6-3cd0-4f8a-b02e-0da21b7a30ca",
+    "Amount": 1468,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-11-26T14:07:38.4007852+01:00",
+    "IsAllocation": false
+  },
+  {
+    "Id": "4d7f31e2-62fa-4d9f-b943-cfeb0800c7b9",
+    "Amount": 550,
+    "Note": "bosch desszert",
+    "Budget": "Fun",
+    "Date": "2026-11-26T14:07:38.4007852+01:00",
+    "IsAllocation": false
+  },
+  {
+    "Id": "39266ecb-d36d-4e1e-808e-e21ac9153bca",
+    "Amount": 440,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-11-26T14:07:38.4007852+01:00",
+    "IsAllocation": false
+  },
+  {
+    "Id": "0dcf3c6b-22a2-4efb-abed-151ddf3b30e0",
+    "Amount": 4490,
+    "Note": "alphazoo",
+    "Budget": "Fun",
+    "Date": "2026-11-26T14:07:38.4007852+01:00",
+    "IsAllocation": false
+  },
+  {
+    "Id": "e881323f-402e-4a83-b39d-e0fd5a533f9e",
+    "Amount": 399,
+    "Note": "apple cloud",
+    "Budget": "Fun",
+    "Date": "2026-11-26T14:07:38.4007852+01:00",
+    "IsAllocation": false
+  },
+  {
+    "Id": "ddd9c7da-49de-43bb-942d-bd5fb04e997b",
+    "Amount": 1229,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-11-26T14:07:38.4007852+01:00",
+    "IsAllocation": false
+  },
+  {
+    "Id": "ac5541e3-ca2e-4252-883e-f8326db4152c",
+    "Amount": 550,
+    "Note": "bosch desszert",
+    "Budget": "Fun",
+    "Date": "2026-11-26T14:07:38.4007852+01:00",
+    "IsAllocation": false
   }
 ]
