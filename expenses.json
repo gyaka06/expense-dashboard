@@ -3846,5 +3846,85 @@
     "Budget": "Living",
     "Date": "2026-11-30T08:41:05.4880429+01:00",
     "IsAllocation": false
+  },
+  {
+    "Id": "7a13e5e6-3189-4905-afbb-d4c09f6a9f28",
+    "Amount": 9000,
+    "Note": "chatgpt",
+    "Budget": "Fun",
+    "Date": "2026-11-30T10:45:22.754",
+    "IsAllocation": false
+  },
+  {
+    "Id": "b8700ec7-3a67-422b-87a4-b28ec4e6c003",
+    "Amount": 870,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-11-30T10:45:22.754",
+    "IsAllocation": false
+  },
+  {
+    "Id": "2545c266-d4fb-407f-b677-2a34e19d080d",
+    "Amount": 400,
+    "Note": "havi csomagd\u00EDj",
+    "Budget": "Fun",
+    "Date": "2026-11-30T10:45:22.754",
+    "IsAllocation": false
+  },
+  {
+    "Id": "43598a4c-108b-4777-9f43-dd6f8fb1e3ca",
+    "Amount": 1181,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-11-30T08:07:55.244",
+    "IsAllocation": false
+  },
+  {
+    "Id": "5bd4413f-2139-4fc3-a189-145d330aa5b5",
+    "Amount": 410,
+    "Note": "bosch desszert",
+    "Budget": "Fun",
+    "Date": "2026-11-30T08:07:55.244",
+    "IsAllocation": false
+  },
+  {
+    "Id": "b9bf7050-c9f0-4aff-af17-6761d114b137",
+    "Amount": 1250,
+    "Note": "vodi\u00E1n",
+    "Budget": "Fun",
+    "Date": "2026-11-30T08:07:55.244",
+    "IsAllocation": false
+  },
+  {
+    "Id": "44ea995c-95fd-4bdf-8a10-2491e2824563",
+    "Amount": 475,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-11-30T09:29:10.454",
+    "IsAllocation": false
+  },
+  {
+    "Id": "19a706d6-86d8-46ac-8cf3-0d4f67f148b1",
+    "Amount": 1181,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-11-30T09:29:10.454",
+    "IsAllocation": false
+  },
+  {
+    "Id": "43e8b622-e072-472b-849e-7f7214599eab",
+    "Amount": 1360,
+    "Note": "bosch d\u00E9lut\u00E1n",
+    "Budget": "Living",
+    "Date": "2026-11-30T09:29:10.454",
+    "IsAllocation": false
+  },
+  {
+    "Id": "0755b6ce-418e-437d-b748-1951960dec69",
+    "Amount": 450,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-11-30T09:29:10.454",
+    "IsAllocation": false
   }
 ]
