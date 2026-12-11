@@ -54,5 +54,12 @@
     "SavingsBudget": 237000,
     "FunBudget": 200000,
     "LivingBudget": 200000
+  },
+  {
+    "Year": 2026,
+    "Month": 12,
+    "SavingsBudget": 234550,
+    "FunBudget": 200000,
+    "LivingBudget": 200000
   }
 ]

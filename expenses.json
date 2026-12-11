@@ -3990,5 +3990,85 @@
     "Budget": "Savings",
     "Date": "2026-11-30T09:12:08.4",
     "IsAllocation": true
+  },
+  {
+    "Id": "ddcffa18-260c-4b8a-b200-234b71211be0",
+    "Amount": 1650,
+    "Note": "nasi",
+    "Budget": "Fun",
+    "Date": "2026-12-08T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "8191509c-0934-4d11-ac77-7f1da5ee7533",
+    "Amount": 600,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-12-09T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "837f5a01-09bc-4918-9071-afb7a852dde6",
+    "Amount": 1587,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-12-09T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "d76ed75e-62f2-4cd8-b59e-e3b68910e16f",
+    "Amount": 550,
+    "Note": "bosch desszert",
+    "Budget": "Fun",
+    "Date": "2026-12-09T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "4ff7e105-deb4-4261-b287-5fc354ea84b8",
+    "Amount": 450,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-12-10T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "f292b020-9749-4c38-951c-aa0ec73b0fff",
+    "Amount": 1200,
+    "Note": "k\u00E1v\u00E9f\u0151z\u0151 gari",
+    "Budget": "Living",
+    "Date": "2026-12-10T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "d557b6fd-6420-44df-97cb-9921b81819d4",
+    "Amount": 1277,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-12-10T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "d7ee5245-9fe0-479c-a2ac-10998fe2796b",
+    "Amount": 600,
+    "Note": "bosch nasi",
+    "Budget": "Living",
+    "Date": "2026-12-10T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "e36ec04e-7d4b-407d-9836-74988f256c1d",
+    "Amount": 850,
+    "Note": "d\u00FCrer",
+    "Budget": "Fun",
+    "Date": "2026-12-10T10:38:53.034",
+    "IsAllocation": false
+  },
+  {
+    "Id": "95ef0ac9-9168-4899-a757-481539e02158",
+    "Amount": 9700,
+    "Note": "taxi",
+    "Budget": "Fun",
+    "Date": "2026-12-10T10:38:53.034",
+    "IsAllocation": false
   }
 ]
