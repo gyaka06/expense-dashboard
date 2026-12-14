@@ -4070,5 +4070,45 @@
     "Budget": "Fun",
     "Date": "2026-12-10T10:38:53.034",
     "IsAllocation": false
+  },
+  {
+    "Id": "b92a702d-8227-4172-93f9-618ed023712d",
+    "Amount": 1670,
+    "Note": "p\u00E9ks\u00E9g",
+    "Budget": "Living",
+    "Date": "2026-12-12T08:35:25.353",
+    "IsAllocation": false
+  },
+  {
+    "Id": "19fc82b9-81ff-44a5-931f-ce757da37096",
+    "Amount": 4190,
+    "Note": "leak",
+    "Budget": "Fun",
+    "Date": "2026-12-13T08:35:25.353",
+    "IsAllocation": false
+  },
+  {
+    "Id": "834824bb-c073-4903-a219-7c6adb3e87e1",
+    "Amount": 9000,
+    "Note": "fodr\u00E1sz",
+    "Budget": "Living",
+    "Date": "2026-12-13T08:35:25.353",
+    "IsAllocation": false
+  },
+  {
+    "Id": "d160e0c2-9983-4088-b779-ddc05ef5f546",
+    "Amount": 52900,
+    "Note": "Niki aji",
+    "Budget": "Fun",
+    "Date": "2026-12-13T08:35:25.353",
+    "IsAllocation": false
+  },
+  {
+    "Id": "5520de0d-6cc7-4c14-a086-2fbc4596ce5d",
+    "Amount": 3190,
+    "Note": "netflix",
+    "Budget": "Fun",
+    "Date": "2026-12-13T08:35:25.353",
+    "IsAllocation": false
   }
 ]
