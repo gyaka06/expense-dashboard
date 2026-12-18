@@ -4110,5 +4110,117 @@
     "Budget": "Fun",
     "Date": "2026-12-13T08:35:25.353",
     "IsAllocation": false
+  },
+  {
+    "Id": "48761abf-c701-4db3-8ab3-55f925960e57",
+    "Amount": 660,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-12-15T08:36:07.583",
+    "IsAllocation": false
+  },
+  {
+    "Id": "6db26c2a-3234-4a17-984f-af8a7ec41f03",
+    "Amount": 1563,
+    "Note": "bosch eb\u00E9d",
+    "Budget": "Living",
+    "Date": "2026-12-15T08:36:07.583",
+    "IsAllocation": false
+  },
+  {
+    "Id": "ccc5102d-825d-4162-bbe8-91f59de4cca8",
+    "Amount": 815,
+    "Note": "bosch desszert",
+    "Budget": "Fun",
+    "Date": "2026-12-15T08:36:07.583",
+    "IsAllocation": false
+  },
+  {
+    "Id": "423817b0-4c36-4303-89ac-8c90b6f233f7",
+    "Amount": 600,
+    "Note": "bosch desszert",
+    "Budget": "Fun",
+    "Date": "2026-12-15T08:36:07.583",
+    "IsAllocation": false
+  },
+  {
+    "Id": "97d7113f-0def-450a-9ea4-8a072be9e342",
+    "Amount": 90575,
+    "Note": "kocsi",
+    "Budget": "Savings",
+    "Date": "2026-12-16T12:42:49.8162538+01:00",
+    "IsAllocation": false
+  },
+  {
+    "Id": "9efbcece-b480-45b2-b870-2377adc41dc1",
+    "Amount": 770,
+    "Note": "bosch reggeli",
+    "Budget": "Living",
+    "Date": "2026-12-16T12:54:01.717",
+    "IsAllocation": false
+  },
+  {
+    "Id": "5d588f2e-add9-4e25-828d-735adeb7133c",
+    "Amount": 265,
+    "Note": "bosch desszert",
+    "Budget": "Fun",
+    "Date": "2026-12-16T12:54:01.717",
+    "IsAllocation": false
+  },
+  {
+    "Id": "11f41076-d043-425b-a5ea-c699fe5e845c",
+    "Amount": 6990,
+    "Note": "yt prem",
+    "Budget": "Fun",
+    "Date": "2026-12-16T12:54:01.717",
+    "IsAllocation": false
+  },
+  {
+    "Id": "41a4e790-a9fc-4a2f-8e74-d35dfdf146ae",
+    "Amount": 303,
+    "Note": "eseti megb\u00EDz\u00E1sok k\u00F6lts\u00E9ge",
+    "Budget": "Living",
+    "Date": "2026-12-16T12:54:01.717",
+    "IsAllocation": false
+  },
+  {
+    "Id": "c4a40996-2cba-4440-a418-887b094c2d81",
+    "Amount": 1900,
+    "Note": "sn\u00FCssz",
+    "Budget": "Fun",
+    "Date": "2026-12-17T12:54:01.717",
+    "IsAllocation": false
+  },
+  {
+    "Id": "6c0ed385-98ee-4345-8b23-d0a308a9aa77",
+    "Amount": 5549,
+    "Note": "h\u00E9tker",
+    "Budget": "Fun",
+    "Date": "2026-12-17T12:54:01.717",
+    "IsAllocation": false
+  },
+  {
+    "Id": "909de1fc-5224-46d8-a2e7-6a6bf5c08d03",
+    "Amount": 2990,
+    "Note": "disney plus",
+    "Budget": "Fun",
+    "Date": "2026-12-17T12:54:01.717",
+    "IsAllocation": false
+  },
+  {
+    "Id": "d8d9be28-8aff-4640-8605-936fd525b35a",
+    "Amount": 2799,
+    "Note": "h\u00E9tker",
+    "Budget": "Fun",
+    "Date": "2026-12-17T12:54:01.717",
+    "IsAllocation": false
+  },
+  {
+    "Id": "092471b6-f440-49f5-8dd0-f675e6377b91",
+    "Amount": 6000,
+    "Note": "sekiz",
+    "Budget": "Living",
+    "Date": "2026-12-18T12:54:01.717",
+    "IsAllocation": false
   }
 ]
